@@ -402,6 +402,30 @@ function runTests() {
       }),
     },
     {
+      name: '✅ Valid complexity metrics (Simple function)',
+      fn: () => validateComplexity({
+        cyclomaticComplexity: 3,
+        halsteadEffort: 1200,
+        reuseCount: 2,
+      }),
+    },
+    {
+      name: '❌ Cyclomatic complexity exceeds threshold (CC > 10)',
+      fn: () => validateComplexity({
+        cyclomaticComplexity: 15,
+        halsteadEffort: 5000,
+        reuseCount: 1,
+      }),
+    },
+    {
+      name: '❌ Halstead effort exceeds recommended limit (> 20,000)',
+      fn: () => validateComplexity({
+        cyclomaticComplexity: 8,
+        halsteadEffort: 25000,
+        reuseCount: 3,
+      }),
+    },
+    {
       name: '📊 Health Score computation demo',
       fn: () => {
         const result = computeHealthScore({

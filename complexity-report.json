@@ -1,0 +1,203 @@
+{
+  "timestamp": "2026-04-14T13:37:11.760Z",
+  "summary": {
+    "totalFunctions": 19,
+    "simple": 19,
+    "moderate": 0,
+    "high": 0,
+    "flagged": 0,
+    "averageCC": 1.32
+  },
+  "details": [
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "tier",
+      "startLine": 41,
+      "endLine": 42,
+      "cyclomaticComplexity": 3,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "submitPost",
+      "startLine": 221,
+      "endLine": 233,
+      "cyclomaticComplexity": 3,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "canonical",
+      "startLine": 26,
+      "endLine": 27,
+      "cyclomaticComplexity": 2,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "catColor",
+      "startLine": 58,
+      "endLine": 62,
+      "cyclomaticComplexity": 2,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "VIBE_SCALE",
+      "startLine": 6,
+      "endLine": 7,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "SUPPORT_CATEGORIES",
+      "startLine": 14,
+      "endLine": 15,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "ENGAGEMENT_TIERS",
+      "startLine": 18,
+      "endLine": 19,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "INITIAL_STATE",
+      "startLine": 45,
+      "endLine": 56,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "GLOBAL_CSS",
+      "startLine": 67,
+      "endLine": 68,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "ScaleTag",
+      "startLine": 120,
+      "endLine": 122,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "Pill",
+      "startLine": 123,
+      "endLine": 125,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "Bar",
+      "startLine": 126,
+      "endLine": 132,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "pts",
+      "startLine": 136,
+      "endLine": 137,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "fill",
+      "startLine": 141,
+      "endLine": 142,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "c",
+      "startLine": 159,
+      "endLine": 160,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "hs",
+      "startLine": 186,
+      "endLine": 191,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "r",
+      "startLine": 200,
+      "endLine": 201,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "TABS",
+      "startLine": 235,
+      "endLine": 236,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    },
+    {
+      "filePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\project\\Mind-Flow-\\my-app\\src\\App.jsx",
+      "functionName": "item",
+      "startLine": 302,
+      "endLine": 303,
+      "cyclomaticComplexity": 1,
+      "complexity_level": "Simple",
+      "complexity_risk": "Low",
+      "flagged": false
+    }
+  ]
+}
